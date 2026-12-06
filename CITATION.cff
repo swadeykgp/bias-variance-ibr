@@ -1,0 +1,21 @@
+cff-version: 1.2.0
+message: "If you use this research-inspired implementation, please cite the associated paper."
+title: "Bias-Variance IBR Reference Implementation"
+version: 0.1.0
+preferred-citation:
+  type: article
+  title: "Bias–variance games for tiny model synthesis in resource-constrained Earth Observation systems"
+  authors:
+    - family-names: Dey
+      given-names: Swarnava
+    - family-names: Dasgupta
+      given-names: Pallab
+    - family-names: Chakrabarti
+      given-names: Partha P.
+  journal: Journal of Systems Architecture
+  year: 2026
+  doi: 10.1016/j.sysarc.2026.103769
+  article-number: '103769'
+authors:
+  - family-names: Dey
+    given-names: Swarnava
