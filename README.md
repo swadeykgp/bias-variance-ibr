@@ -56,5 +56,3 @@ Use `summarize()` across R independently repeated full K-model estimates, rather
 ## Citation
 
 Swarnava Dey, Pallab Dasgupta, Partha P. Chakrabarti. Bias–variance games for tiny model synthesis in resource-constrained Earth Observation systems. *Journal of Systems Architecture*, 2026, article 103769. https://doi.org/10.1016/j.sysarc.2026.103769
-
-Before publishing, review release rights, choose an approved license, and decide whether to add validated EO adapters and reproducibility assets. No datasets, original checkpoints, private notebook paths or paper result tables are bundled in this reference package.
